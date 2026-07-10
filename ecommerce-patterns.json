@@ -1,0 +1,44 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Ecommerce Patterns",
+  "collectionId": "ecom-patterns-001",
+  "folders": [
+    { "_id": "f-creational", "name": "Creational", "containerId": "", "created": "2026-07-08T00:00:00.000Z", "sortNum": 10000 },
+    { "_id": "f-structural", "name": "Structural", "containerId": "", "created": "2026-07-08T00:00:00.000Z", "sortNum": 20000 },
+    { "_id": "f-behavioral", "name": "Behavioral", "containerId": "", "created": "2026-07-08T00:00:00.000Z", "sortNum": 30000 },
+    { "_id": "f-solid", "name": "SOLID", "containerId": "", "created": "2026-07-08T00:00:00.000Z", "sortNum": 40000 }
+  ],
+  "requests": [
+    { "_id": "r1", "colId": "ecom-patterns-001", "containerId": "f-creational", "name": "Singleton", "url": "localhost:8080/api/creational/singleton", "method": "GET", "sortNum": 100 },
+    { "_id": "r2", "colId": "ecom-patterns-001", "containerId": "f-creational", "name": "Factory Method", "url": "localhost:8080/api/creational/factory-method?type=CRYPTO&amount=100", "method": "GET", "sortNum": 200 },
+    { "_id": "r3", "colId": "ecom-patterns-001", "containerId": "f-creational", "name": "Abstract Factory", "url": "localhost:8080/api/creational/abstract-factory?region=LOCAL", "method": "GET", "sortNum": 300 },
+    { "_id": "r4", "colId": "ecom-patterns-001", "containerId": "f-creational", "name": "Builder", "url": "localhost:8080/api/creational/builder", "method": "GET", "sortNum": 400 },
+    { "_id": "r5", "colId": "ecom-patterns-001", "containerId": "f-creational", "name": "Prototype", "url": "localhost:8080/api/creational/prototype", "method": "GET", "sortNum": 500 },
+
+    { "_id": "r6", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Adapter", "url": "localhost:8080/api/structural/adapter", "method": "GET", "sortNum": 100 },
+    { "_id": "r7", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Bridge", "url": "localhost:8080/api/structural/bridge", "method": "GET", "sortNum": 200 },
+    { "_id": "r8", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Composite", "url": "localhost:8080/api/structural/composite", "method": "GET", "sortNum": 300 },
+    { "_id": "r9", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Decorator", "url": "localhost:8080/api/structural/decorator", "method": "GET", "sortNum": 400 },
+    { "_id": "r10", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Facade", "url": "localhost:8080/api/structural/facade?product=Laptop&amount=1000", "method": "GET", "sortNum": 500 },
+    { "_id": "r11", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Flyweight", "url": "localhost:8080/api/structural/flyweight", "method": "GET", "sortNum": 600 },
+    { "_id": "r12", "colId": "ecom-patterns-001", "containerId": "f-structural", "name": "Proxy", "url": "localhost:8080/api/structural/proxy?id=1", "method": "GET", "sortNum": 700 },
+
+    { "_id": "r13", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Chain of Responsibility", "url": "localhost:8080/api/behavioral/chain?amount=300", "method": "GET", "sortNum": 100 },
+    { "_id": "r14", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Command", "url": "localhost:8080/api/behavioral/command", "method": "GET", "sortNum": 200 },
+    { "_id": "r15", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Interpreter", "url": "localhost:8080/api/behavioral/interpreter?total=200&percentOff=10", "method": "GET", "sortNum": 300 },
+    { "_id": "r16", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Iterator", "url": "localhost:8080/api/behavioral/iterator", "method": "GET", "sortNum": 400 },
+    { "_id": "r17", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Mediator", "url": "localhost:8080/api/behavioral/mediator", "method": "GET", "sortNum": 500 },
+    { "_id": "r18", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Memento", "url": "localhost:8080/api/behavioral/memento", "method": "GET", "sortNum": 600 },
+    { "_id": "r19", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Observer", "url": "localhost:8080/api/behavioral/observer", "method": "GET", "sortNum": 700 },
+    { "_id": "r20", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "State", "url": "localhost:8080/api/behavioral/state", "method": "GET", "sortNum": 800 },
+    { "_id": "r21", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Strategy", "url": "localhost:8080/api/behavioral/strategy?basePrice=10&quantity=12", "method": "GET", "sortNum": 900 },
+    { "_id": "r22", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Template Method", "url": "localhost:8080/api/behavioral/template?type=EXPRESS", "method": "GET", "sortNum": 1000 },
+    { "_id": "r23", "colId": "ecom-patterns-001", "containerId": "f-behavioral", "name": "Visitor", "url": "localhost:8080/api/behavioral/visitor", "method": "GET", "sortNum": 1100 },
+
+    { "_id": "r24", "colId": "ecom-patterns-001", "containerId": "f-solid", "name": "SRP", "url": "localhost:8080/api/solid/srp?subtotal=100", "method": "GET", "sortNum": 100 },
+    { "_id": "r25", "colId": "ecom-patterns-001", "containerId": "f-solid", "name": "OCP", "url": "localhost:8080/api/solid/ocp?total=100&type=LOYALTY", "method": "GET", "sortNum": 200 },
+    { "_id": "r26", "colId": "ecom-patterns-001", "containerId": "f-solid", "name": "LSP", "url": "localhost:8080/api/solid/lsp", "method": "GET", "sortNum": 300 },
+    { "_id": "r27", "colId": "ecom-patterns-001", "containerId": "f-solid", "name": "ISP", "url": "localhost:8080/api/solid/isp", "method": "GET", "sortNum": 400 },
+    { "_id": "r28", "colId": "ecom-patterns-001", "containerId": "f-solid", "name": "DIP", "url": "localhost:8080/api/solid/dip?orderId=ORD-99", "method": "GET", "sortNum": 500 }
+  ]
+}
